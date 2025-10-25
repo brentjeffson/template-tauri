@@ -2,6 +2,7 @@ import { useState } from "react";
 import reactLogo from "./assets/react.svg";
 import { invoke } from "@tauri-apps/api/core";
 import "./App.css";
+import { Button } from "@components/ui/button";
 
 function App() {
   const [greetMsg, setGreetMsg] = useState("");
@@ -16,6 +17,7 @@ function App() {
     <main className="container">
       <h1 className="text-3xl font-bold underline">
         Welcome to Tauri + React
+        <Button>Click me</Button>
       </h1>
 
       <div className="row">
